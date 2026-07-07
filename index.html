@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowDesk | Enter Your Flow State</title>
+    <meta
+      name="description"
+      content="FlowDesk is a gamified productivity app that helps you enter deep work, level up, and build unstoppable momentum."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              night: "#0B0F19",
+              slatex: "#1E293B",
+              electric: "#7C3AED",
+              neon: "#06B6D4"
+            },
+            fontFamily: {
+              sans: ["Plus Jakarta Sans", "sans-serif"]
+            },
+            boxShadow: {
+              glow: "0 0 0 1px rgba(124,58,237,0.25), 0 10px 40px rgba(124,58,237,0.25)",
+              cyan: "0 0 0 1px rgba(6,182,212,0.25), 0 10px 35px rgba(6,182,212,0.22)"
+            },
+            backgroundImage: {
+              "hero-grid":
+                "linear-gradient(to right, rgba(148,163,184,0.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(148,163,184,0.07) 1px, transparent 1px)"
+            }
+          }
+        }
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-night text-slate-100 antialiased selection:bg-electric/30">
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+      <div id="mouse-glow" class="absolute h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-neon/25 blur-3xl"></div>
+      <div class="absolute -top-28 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-electric/35 blur-3xl"></div>
+      <div class="absolute right-0 top-1/3 h-80 w-80 rounded-full bg-neon/20 blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 h-72 w-72 rounded-full bg-electric/20 blur-3xl"></div>
+    </div>
+
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-night/70 backdrop-blur-xl">
+      <nav class="mx-auto flex w-[min(1120px,92%)] items-center justify-between py-4">
+        <a href="#" class="group inline-flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-electric to-neon text-white shadow-cyan">
+            <i data-lucide="zap" class="h-5 w-5"></i>
+          </span>
+          <span class="text-lg font-bold tracking-tight">FlowDesk</span>
+        </a>
+
+        <ul class="hidden items-center gap-8 text-sm text-slate-300 md:flex">
+          <li><a href="#features" class="transition hover:text-white">Features</a></li>
+          <li><a href="#pricing" class="transition hover:text-white">Pricing</a></li>
+          <li><a href="#testimonials" class="transition hover:text-white">Testimonials</a></li>
+        </ul>
+
+        <a
+          href="#signup"
+          class="hidden rounded-xl border border-electric/50 bg-electric/20 px-4 py-2 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-electric/30 md:inline-block"
+          >Sign Up Free</a
+        >
+        <button
+          id="mobile-menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="inline-flex rounded-xl border border-white/15 bg-white/5 p-2 text-slate-200 transition hover:bg-white/10 md:hidden"
+        >
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </nav>
+      <div id="mobile-menu" class="hidden border-t border-white/10 bg-night/90 md:hidden">
+        <ul class="mx-auto flex w-[min(1120px,92%)] flex-col gap-1 py-3 text-sm text-slate-200">
+          <li><a href="#features" class="mobile-nav-link block rounded-lg px-3 py-2 transition hover:bg-white/10">Features</a></li>
+          <li><a href="#pricing" class="mobile-nav-link block rounded-lg px-3 py-2 transition hover:bg-white/10">Pricing</a></li>
+          <li><a href="#testimonials" class="mobile-nav-link block rounded-lg px-3 py-2 transition hover:bg-white/10">Testimonials</a></li>
+          <li><a href="#signup" class="mobile-nav-link mt-1 block rounded-lg bg-electric/20 px-3 py-2 font-semibold text-white transition hover:bg-electric/30">Sign Up Free</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="relative overflow-hidden">
+        <div class="mx-auto grid w-[min(1120px,92%)] gap-12 py-16 md:py-24 lg:grid-cols-2 lg:items-center">
+          <div>
+            <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300">
+              <i data-lucide="sparkles" class="h-4 w-4 text-neon"></i>
+              Trusted by deep-work builders worldwide
+            </span>
+            <h1 class="mt-6 text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
+              Enter Your Flow State.
+              <span class="bg-gradient-to-r from-electric to-neon bg-clip-text text-transparent">Crush Your Goals.</span>
+            </h1>
+            <p class="mt-6 max-w-xl text-base text-slate-300 sm:text-lg">
+              FlowDesk turns every task into momentum. Gamify your day with RPG and tycoon mechanics, unlock dopamine rewards,
+              and build a streak that keeps your focus engine running.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a
+                href="#signup"
+                class="cta-pulse rounded-xl bg-gradient-to-r from-electric to-neon px-6 py-3 font-semibold text-white shadow-cyan transition hover:-translate-y-0.5"
+                >Get Started for Free</a
+              >
+              <a
+                href="#features"
+                class="rounded-xl border border-white/15 bg-white/5 px-6 py-3 font-semibold text-slate-100 transition hover:bg-white/10"
+                >See Mechanics</a
+              >
+            </div>
+            <div class="mt-8 grid max-w-md grid-cols-3 gap-3">
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3 text-center">
+                <p class="text-xs text-slate-400">Focus Sessions</p>
+                <p class="mt-1 text-xl font-bold"><span data-counter data-target="128000">0</span>+</p>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3 text-center">
+                <p class="text-xs text-slate-400">Hours Saved</p>
+                <p class="mt-1 text-xl font-bold"><span data-counter data-target="470000">0</span>+</p>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-white/5 p-3 text-center">
+                <p class="text-xs text-slate-400">Avg Streak</p>
+                <p class="mt-1 text-xl font-bold"><span data-counter data-target="21">0</span> days</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div class="absolute -inset-3 rounded-3xl bg-gradient-to-r from-electric/25 to-neon/25 blur-xl"></div>
+            <article class="relative rounded-3xl border border-white/15 bg-white/5 p-6 shadow-glow backdrop-blur-xl">
+              <div class="mb-5 flex items-center justify-between">
+                <div>
+                  <p class="text-sm text-slate-400">Focus Session</p>
+                  <p class="text-xl font-bold">World Forge #12</p>
+                </div>
+                <span class="rounded-lg border border-neon/40 bg-neon/15 px-3 py-1 text-xs font-semibold text-neon">+240 XP</span>
+              </div>
+              <div class="grid grid-cols-3 gap-3">
+                <div class="rounded-xl border border-white/10 bg-slatex/70 p-3">
+                  <p class="text-xs text-slate-400">Streak</p>
+                  <p class="mt-1 text-lg font-bold">16 days</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-slatex/70 p-3">
+                  <p class="text-xs text-slate-400">Coins</p>
+                  <p class="mt-1 text-lg font-bold">1,840</p>
+                </div>
+                <div class="rounded-xl border border-white/10 bg-slatex/70 p-3">
+                  <p class="text-xs text-slate-400">Focus</p>
+                  <p class="mt-1 text-lg font-bold">92%</p>
+                </div>
+              </div>
+              <div class="mt-5 rounded-2xl border border-white/10 bg-slatex/70 p-4">
+                <div class="mb-3 flex items-center justify-between text-xs text-slate-400">
+                  <span>Daily Progress</span>
+                  <span>4h 20m / 5h</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-700">
+                  <div class="h-full w-[86%] rounded-full bg-gradient-to-r from-electric to-neon"></div>
+                </div>
+                <div class="mt-4 h-24 w-full rounded-xl bg-hero-grid bg-[size:24px_24px]"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="mx-auto w-[min(1120px,92%)] py-16 md:py-24">
+        <div class="mb-10 text-center">
+          <h2 class="text-3xl font-bold md:text-4xl">Built to Make Focus Addictive</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-slate-300">
+            Every mechanic is designed to keep your momentum high and your distractions low.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="feature-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+            <span class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-electric/20 text-electric">
+              <i data-lucide="factory" class="h-6 w-6"></i>
+            </span>
+            <h3 class="text-xl font-semibold">Focus Factory</h3>
+            <p class="mt-3 text-slate-300">
+              Run gamified Pomodoro cycles and build virtual factories or worlds with every deep work session completed.
+            </p>
+          </article>
+          <article class="feature-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+            <span class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-neon/20 text-neon">
+              <i data-lucide="trophy" class="h-6 w-6"></i>
+            </span>
+            <h3 class="text-xl font-semibold">Dopamine Rewards</h3>
+            <p class="mt-3 text-slate-300">
+              Level up, unlock badges, and earn virtual currency as your consistency compounds into serious momentum.
+            </p>
+          </article>
+          <article class="feature-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+            <span class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-electric/20 text-electric">
+              <i data-lucide="chart-no-axes-column" class="h-6 w-6"></i>
+            </span>
+            <h3 class="text-xl font-semibold">Deep Analytics</h3>
+            <p class="mt-3 text-slate-300">
+              Track streaks, identify peak focus windows, and optimize your daily time allocation with elegant insights.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="mx-auto w-[min(1120px,92%)] py-16 md:py-24">
+        <div class="text-center">
+          <h2 class="text-3xl font-bold md:text-4xl">Simple Pricing. Serious Output.</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-slate-300">
+            Start free and upgrade when you are ready to scale your focus stack.
+          </p>
+          <div class="mx-auto mt-8 inline-flex items-center gap-3 rounded-full border border-white/15 bg-white/5 px-4 py-2">
+            <span class="text-sm font-medium text-slate-300">Monthly</span>
+            <button
+              id="billing-toggle"
+              type="button"
+              role="switch"
+              aria-checked="false"
+              class="relative h-7 w-14 rounded-full bg-slate-700 transition focus:outline-none focus:ring-2 focus:ring-electric"
+            >
+              <span id="toggle-thumb" class="absolute left-1 top-1 h-5 w-5 rounded-full bg-white transition"></span>
+            </button>
+            <span class="text-sm font-medium text-slate-300">Yearly <span class="text-neon">(save 27%)</span></span>
+          </div>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <article class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-lg">
+            <h3 class="text-2xl font-bold">Free Tier</h3>
+            <p class="mt-2 text-slate-300">Perfect for individual focus builders.</p>
+            <p class="mt-6 text-4xl font-extrabold">$0<span class="text-base font-medium text-slate-400">/mo</span></p>
+            <ul class="mt-6 space-y-3 text-slate-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> 3 active worlds</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> Basic streak analytics</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> Weekly progress recap</li>
+            </ul>
+            <a href="#signup" class="mt-8 inline-block rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-semibold transition hover:bg-white/10">Get Started</a>
+          </article>
+
+          <article class="relative rounded-2xl border border-electric/60 bg-gradient-to-br from-electric/15 to-neon/10 p-8 shadow-glow backdrop-blur-lg">
+            <div class="absolute right-5 top-5 rounded-full border border-neon/40 bg-neon/20 px-3 py-1 text-xs font-semibold text-neon">
+              Most Popular
+            </div>
+            <h3 class="text-2xl font-bold">Pro Builder</h3>
+            <p class="mt-2 text-slate-200">For builders who want max output and scale.</p>
+            <p class="mt-6 text-4xl font-extrabold">
+              <span id="pro-price">$9</span>
+              <span id="pro-billing" class="text-base font-medium text-slate-300">/mo</span>
+            </p>
+            <ul class="mt-6 space-y-3 text-slate-200">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> Infinite worlds and quests</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> Team focus spaces</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-neon"></i> Advanced API syncs</li>
+            </ul>
+            <a href="#signup" class="mt-8 inline-block rounded-xl bg-gradient-to-r from-electric to-neon px-5 py-3 font-semibold text-white shadow-cyan transition hover:-translate-y-0.5">
+              Upgrade to Pro
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="testimonials" class="mx-auto w-[min(1120px,92%)] py-16 md:py-24">
+        <div class="mb-10 text-center">
+          <h2 class="text-3xl font-bold md:text-4xl">Loved by Builders, Founders, and Students</h2>
+        </div>
+
+        <div class="relative">
+          <div id="testimonial-track" class="grid gap-6 md:grid-cols-3">
+            <article class="testimonial-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+              <p class="text-slate-200">
+                "FlowDesk made focus feel like a game I want to win. I reclaimed 11 hours every week without burnout."
+              </p>
+              <p class="mt-4 text-sm font-semibold text-neon">Aylin K. • Remote Product Builder</p>
+            </article>
+            <article class="testimonial-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+              <p class="text-slate-200">
+                "Our startup team ships faster now. The shared quests and streaks created real accountability."
+              </p>
+              <p class="mt-4 text-sm font-semibold text-neon">Darren L. • SaaS Founder</p>
+            </article>
+            <article class="testimonial-card rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-lg">
+              <p class="text-slate-200">
+                "I used to procrastinate every night. The reward system helped me stay consistent through exams."
+              </p>
+              <p class="mt-4 text-sm font-semibold text-neon">Selin T. • CS Student</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="mx-auto w-[min(980px,92%)] py-16 md:py-24">
+        <div class="rounded-3xl border border-white/15 bg-white/5 p-8 text-center shadow-cyan backdrop-blur-xl md:p-12">
+          <h2 class="text-3xl font-bold md:text-4xl">Ready to double your output?</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-slate-300">Create your free account today and turn every day into a high-score session.</p>
+          <form id="signup-form" class="mx-auto mt-8 flex max-w-xl flex-col gap-3 sm:flex-row" novalidate>
+            <label for="email" class="sr-only">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="Enter your work email"
+              class="w-full rounded-xl border border-white/15 bg-slatex/80 px-4 py-3 text-white placeholder:text-slate-400 focus:border-neon focus:outline-none"
+            />
+            <button type="submit" class="rounded-xl bg-gradient-to-r from-electric to-neon px-6 py-3 font-semibold text-white shadow-cyan transition hover:-translate-y-0.5">
+              Launch FlowDesk
+            </button>
+          </form>
+          <p id="form-message" class="mt-4 min-h-6 text-sm text-slate-300" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10">
+      <div class="mx-auto flex w-[min(1120px,92%)] flex-col items-start justify-between gap-6 py-8 md:flex-row md:items-center">
+        <p class="text-sm text-slate-400">© 2026 FlowDesk. All rights reserved.</p>
+        <ul class="flex flex-wrap items-center gap-5 text-sm text-slate-300">
+          <li><a href="#" class="transition hover:text-white">Roadmap</a></li>
+          <li><a href="#" class="transition hover:text-white">Changelog</a></li>
+          <li><a href="#" class="transition hover:text-white">Documentation</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          <a href="#" aria-label="X / Twitter" class="rounded-lg border border-white/10 bg-white/5 p-2 text-slate-300 transition hover:text-white">
+            <i data-lucide="twitter" class="h-4 w-4"></i>
+          </a>
+          <a href="#" aria-label="GitHub" class="rounded-lg border border-white/10 bg-white/5 p-2 text-slate-300 transition hover:text-white">
+            <i data-lucide="github" class="h-4 w-4"></i>
+          </a>
+          <a href="#" aria-label="Discord" class="rounded-lg border border-white/10 bg-white/5 p-2 text-slate-300 transition hover:text-white">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
